@@ -64,13 +64,13 @@
 ***
 
 # 10. Timeline
-> * 03/20 : Idea
-> * 03/23 : Proposal presentation
+
 
 ***
 
 # 11. Process Log
-
+> * 03/20 : Idea
+> * 03/23 : Proposal presentation
 
 ***
 
