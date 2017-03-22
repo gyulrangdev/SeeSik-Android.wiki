@@ -31,19 +31,18 @@
 * Calorie graph by monthly, weekly, and yearly 
 
 * Weight graph
->Using food nutrition data base from '식품안전나라'
+> Using food nutrition data base from '식품안전나라'
 
-* High visualization of wieght
+* Visualization of weight
 
 ***
 
 # 6. Key Features
-* You can view changes in weight as a visual material.
-
+* You know changes of weight as a visual icon.
 
 # 7. Problems of existing applications (mentioned by users)
 >
->* Large capacity
+>* Need large capacity
 >* Complicated UI
 >* Too many functions
 >* Low readability(information not found in one eye)
@@ -52,10 +51,10 @@
 
 # 8. Differentiated feature
 >
+>* Small capacity
 >* Simple UI
->* Small dosage
->* Anything that needs to be done
->* Changes in visual shape
+>* Only essential functions
+>* Visualized weight changes
 
 # 9. Roles of each member
 * 김혜미 : 
@@ -65,7 +64,8 @@
 ***
 
 # 10. Timeline
-> 03/20 : Idea
+> * 03/20 : Idea
+> * 03/23 : Proposal presentation
 
 ***
 
