@@ -28,7 +28,6 @@
 
 # 5. Contents
 * Menu recommendation
-> Server has set of problems & rooms of game
 
 * Calorie graph by monthly, weekly, and yearly 
 
