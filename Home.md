@@ -22,7 +22,7 @@
 ***
 
 # 4. Target
-* People who is interested in diet
+* People who are interested in diet
 
 ***
 
