@@ -22,6 +22,8 @@
 
 # 4. Target
 * People who are interested in diet
+> Diet not only means losing weight, includes getting weight and also maintaining healthy body.
+
 
 ***
 
@@ -57,14 +59,21 @@
 >* Visualized weight changes
 
 # 9. Roles of each member
-* 김혜미 : 
-* 장재나 : 
-* 안소현 :
+* 김혜미 : Coding & Design
+* 장재나 : Coding & DB
+* 안소현 : Coding & GUI
 
 ***
 
 # 10. Timeline
+>
+>* 3/23 First roposal
+>* 3/23~4/6 Concept Design
+>* 4/6 Final proposal
+>* 4/6~5/18 Implementation
+>* 5/18~6/8 Testing & Debugging
 
+![](http://postfiles2.naver.net/MjAxNzAzMjJfMTk2/MDAxNDkwMTgxNTEwNDky.FmycUFhQy6auVygicnI2aFjhh94on4-1Wj9SKKHDu8Eg.oMd5I-ca2id0_TebCa9rOp3EUzukm6xcQt_c5ErQBFIg.PNG.zozon1330/timeline.PNG?type=w2)
 
 ***
 
