@@ -10,13 +10,13 @@
 
 # 2. Member Information
 * 김혜미(zozon1330@naver.com)
-* 장재나
-* 안소현
+* 장재나(jaena96@naver.com)
+* 안소현(ansh4393@gmail.com)
 
 ***
 
 # 3. Brief description
-* This application shows increased weight and decreased weight in visual
+* This application shows increased weight and decreased weight in visual icon
 
 ***
 
@@ -31,7 +31,7 @@
 * Calorie graph by monthly, weekly, and yearly 
 
 * Weight graph
-> Using food nutrition data base from '식품안전나라'
+>Using food nutrition data base from '식품안전나라'
 
 * High visualization of wieght
 
@@ -42,18 +42,20 @@
 
 
 # 7. Problems of existing applications (mentioned by users)
-* Large capacity
-* Complicated UI
-* Too many functions
-* Low readability(information not found in one eye)
+>
+>* Large capacity
+>* Complicated UI
+>* Too many functions
+>* Low readability(information not found in one eye)
 
 ***
 
 # 8. Differentiated feature
-* Simple UI
-* Small dosage
-* Anything that needs to be done
-* Changes in visual shape
+>
+>* Simple UI
+>* Small dosage
+>* Anything that needs to be done
+>* Changes in visual shape
 
 # 9. Roles of each member
 * 김혜미 : 
