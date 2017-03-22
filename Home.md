@@ -39,25 +39,22 @@
 ***
 
 # 5. Key Features
-> You can view changes in weight as a visual material.
-> Large capacity
-> Complicated UI
-> Too many functions
-> Low readability(information not found in one eye)
+* You can view changes in weight as a visual material.
+
 
 # 6. Problems of existing applications (mentioned by users)
->
-* Socket programing
-* Store problems by making txt file(including file reader)
-* Set game room for user by using GUI
+* Large capacity
+* Complicated UI
+* Too many functions
+* Low readability(information not found in one eye)
 
 ***
 
 # 7. Differentiated feature
-> Simple UI
-> Small dosage
-> Anything that needs to be done
-> Changes in visual shape
+* Simple UI
+* Small dosage
+* Anything that needs to be done
+* Changes in visual shape
 
 # 8. Roles of each member
 * 김혜미 : 
@@ -66,7 +63,8 @@
 
 ***
 
-# 9. Timeline(
+# 9. Timeline
+> 03/20 : Idea
 
 ***
 
