@@ -54,10 +54,10 @@
 ***
 
 # 7. Differentiated feature
-① Simple UI
-② Small dosage
-③ Anything that needs to be done
-④ Changes in visual shape
+> Simple UI
+> Small dosage
+> Anything that needs to be done
+> Changes in visual shape
 
 # 8. Roles of each member
 * 김혜미 : 
