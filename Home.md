@@ -37,11 +37,11 @@
 
 ***
 
-# 5. Key Features
+# 6. Key Features
 * You can view changes in weight as a visual material.
 
 
-# 6. Problems of existing applications (mentioned by users)
+# 7. Problems of existing applications (mentioned by users)
 * Large capacity
 * Complicated UI
 * Too many functions
@@ -49,27 +49,27 @@
 
 ***
 
-# 7. Differentiated feature
+# 8. Differentiated feature
 * Simple UI
 * Small dosage
 * Anything that needs to be done
 * Changes in visual shape
 
-# 8. Roles of each member
+# 9. Roles of each member
 * 김혜미 : 
 * 장재나 : 
 * 안소현 :
 
 ***
 
-# 9. Timeline
+# 10. Timeline
 > 03/20 : Idea
 
 ***
 
-# 10. Process Log
+# 11. Process Log
 
 
 ***
 
-# 11. What we have done
+# 12. What we have done
