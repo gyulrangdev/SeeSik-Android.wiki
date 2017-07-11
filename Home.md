@@ -6,6 +6,9 @@
 * icon
 ![](http://blogfiles.naver.net/MjAxNzA0MTdfMjE5/MDAxNDkyNDI0OTE0OTM2.7X9D5_AHSQ8afJHs-jXDU1hh7vwFhyZNmdx3Fu5aJXYg.W5ttvn3Br5Noo5PxM-iV2AOw9hKVQbNip9FddHpW33wg.PNG.zozon1330/icon.png)
 
+* Google Play : https://play.google.com/store/apps/details?id=org.androidtown.seesik
+* Youtube tutorial video : https://youtu.be/zUtn_2rpJpo
+
 ***
 
 # 2. Member Information
@@ -36,19 +39,28 @@
 
 # 5. Detail contents
 
-* Main menu, Visualization of weight
-![](http://blogfiles.naver.net/MjAxNzA0MTdfOTcg/MDAxNDkyNDI0ODY4MDU3.u2dS-bb4BBaY2hkW1t8ObPuN38K3O9kSUUJkyLfbXo0g.hh8rRX5ttOD7Vd6-IpOm9sGaku5dRco9TnJrwetHfsYg.PNG.zozon1330/detail_1.png)
+* Main
+
+![](http://postfiles15.naver.net/MjAxNzA3MTFfMjUy/MDAxNDk5NzUyOTA5NjAz.IpH_umcMrwMAly65dKDyeUUEYJoFaXHfLsI9FED-2sgg.cQ9dseT3hbx61HDcJVaxZ19dRpIoXr0qunWcUE916RQg.JPEG.zozon1330/tutorial1.jpg?type=w2)
+![](http://postfiles14.naver.net/MjAxNzA3MTFfMjQ0/MDAxNDk5NzUyOTA5ODMz.MTDTbCbWoe_N6Mtk_mWO5WhgkHGN_6iCz7RUvpXDWAAg.3hZFn7R4Gi_drbqcxfmRDML4EN-UIh-RNJwzyMqwHncg.JPEG.zozon1330/tutorial2.jpg?type=w2)
 
 * Button input & Daily ingredient graph
-![](http://postfiles15.naver.net/MjAxNzA0MTdfMTIg/MDAxNDkyNDI0ODY4Nzg5.zGipoMd_1zErdpA88_8GNqLAMXj5WhEQRMHwRIHjV2Ug.YB7cojKKHB97BE4FHpl0IuPMAuhn5CxMncp3h_KwF1og.PNG.zozon1330/detail_2.png?type=w2)
 
-* Diet recommandation & Monthly evaluation
-![](http://blogfiles.naver.net/MjAxNzA0MTdfMjE5/MDAxNDkyNDI0ODY5MzIz.mZPDR3iWHbZ3RH4BnoR3sa1GToqwE14ubPEhJCCuUJkg.Q4CQ5FQQd1nO0h1oOEvL1gy1e7j9N_7fDtVhFvewOIQg.PNG.zozon1330/detail_3.png)
+![](http://postfiles11.naver.net/MjAxNzA3MTFfODAg/MDAxNDk5NzUyOTEwMDQ3.Om9AGciK3Z7VoGXej_lEO8VF0V5nX3WCn7AVYRHeWk0g.3T-AzgH9pokpnVuoll_ubxcbRM2S6ql66RAOYcxurKog.PNG.zozon1330/tutorial3.png?type=w2)
+![](http://postfiles13.naver.net/MjAxNzA3MTFfMzcg/MDAxNDk5NzUyOTEwMjQz.PvT0tM-UR_jrV-XrARMro7PV7tWuebLNtIZn3qG6qpcg.qE30h8ltQ3_M14vdctufj2h0YVdgnW6n5zoHRcM2ZV0g.JPEG.zozon1330/tutorial4.jpg?type=w2)
+
+* Monthly evaluation & Diet recommandation
+
+![](http://postfiles7.naver.net/MjAxNzA3MTFfMyAg/MDAxNDk5NzUyOTEwNDQx.hcY1sLFlZ2syp4VonfBjWRpN0gSPstu7G0-QLCqwHnog.KOL9b0WfMHSHtyTckYcDmk1xpGWJSeHv5YFLEQlnms8g.PNG.zozon1330/tutorial5.png?type=w2)
+![](http://postfiles14.naver.net/MjAxNzA3MTFfMjE4/MDAxNDk5NzUyOTEwNjA0.wNVfYD5-1K_g2Z2CG244A7M1RDiXzrw9I7k_yj8Imwwg.rv77EM6s_ShtSt0PPsZGAncsHkipLXd-StJEraeQLUgg.PNG.zozon1330/tutorial6.png?type=w2)
+
+* Setting
+
+![](http://postfiles1.naver.net/MjAxNzA3MTFfMTgz/MDAxNDk5NzUyOTEwODAw.sEGsK8iUF7CLBU9fUnDb34nT3JQMrTQFeycaCZf_wo0g.iw3tIF5cfg9uaCWI0HTNw43ePJK2Vipa4iSpiivpI8Yg.PNG.zozon1330/tutorial7.png?type=w2)
 
 
 > According to graph database,
 > using food nutrition data base from ['식품안전나라'](http://www.foodsafetykorea.go.kr/portal/healthyfoodlife/foodnutrient/simpleSearch.do?menu_no=2805&menu_grp=MENU_NEW03)
-
 
 ***
 
@@ -79,7 +91,7 @@
 
 * 김혜미 : Final presentation, Character design & animation
 * 장재나 : First proposal, Database, Github management
-* 안소현 : Final proposal, GUI, PPT, Coding & GUI
+* 안소현 : Final proposal, PPT, Calendar
 ![](http://blogfiles.naver.net/MjAxNzA0MTdfMjk3/MDAxNDkyNDI0MzQ3NjE0.jzSPiD0uOyen5uPg5YrMbaBM0VXEMigf6zYePYoHxHwg.mdTjEki867TaQaVSHp9GRHw_80AAGHoB3jKo89s3NxMg.PNG.zozon1330/Role_of_each_member.png)
 
 ***
@@ -94,12 +106,3 @@
 ![](http://blogfiles.naver.net/MjAxNzA0MTdfODYg/MDAxNDkyNDI0MzQ4NDEz.zzMWLu330eFKJ4tNZ_cDotF9v_8D2e_5xtObn34SUqsg.oYDKHsMbsDsblPGbm4mIhclu4JPMCRn8M_A5cYA0e_Ug.PNG.zozon1330/Timeline.png)
 
 ***
-
-# 11. Process Log
-> * 03/20 : Idea discussion
-> * 03/23 : Proposal presentation
-> * 04/06 : Final presentation
-
-***
-
-# 12. What we have done
