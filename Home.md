@@ -87,16 +87,9 @@
 >* Only essential functions
 >* Visualized weight changes
 
-# 9. Roles of each member
-
-* 김혜미 : Final presentation, Character design & animation
-* 장재나 : First proposal, Database, Github management
-* 안소현 : Final proposal, PPT, Calendar
-![](http://blogfiles.naver.net/MjAxNzA0MTdfMjk3/MDAxNDkyNDI0MzQ3NjE0.jzSPiD0uOyen5uPg5YrMbaBM0VXEMigf6zYePYoHxHwg.mdTjEki867TaQaVSHp9GRHw_80AAGHoB3jKo89s3NxMg.PNG.zozon1330/Role_of_each_member.png)
-
 ***
 
-# 10. Timeline
+# 9. Timeline
 >
 >* 3/23 First roposal
 >* 3/23~4/6 Concept Design
